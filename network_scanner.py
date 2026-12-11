@@ -294,4 +294,4 @@ if __name__ == "__main__":
         main()
     except KeyboardInterrupt:
         print("\n[!] Scan interrupted by user.")
-=======
+        sys.exit(1)
