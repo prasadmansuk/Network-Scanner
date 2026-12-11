@@ -351,4 +351,3 @@ This tool is intended for **educational purposes and authorized security testing
 Made with 🐍 Python
 
 </div>
->>>>>>> 09f78be461ebf0005203b5e87ef5cebe6b600896
